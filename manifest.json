@@ -2,10 +2,10 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-11-13T07:47:42.723Z",
+  "generatedAt": "2026-11-21T14:15:56.550Z",
   "snapshot": {
     "path": ".vinci/snapshot.json",
-    "sha256": "4d15c63860c77f97554ba338afc5dbfe1fed9325d0739d9b4937db0b5aaf80d8"
+    "sha256": "e3fc3fbec0f5abeb1636bddfbb0ac3297d2e72fde6df2459743662bf61914ece"
   },
   "files": [
     {
@@ -290,8 +290,8 @@
     },
     {
       "path": "members/applications/3583a91e-566f-4725-95c7-c2aeeb6ebf63.md",
-      "sha256": "12edc93f94c231985c747c7add96177f0ddf08c11dd63b8035b7c24026d61670",
-      "bytes": 524
+      "sha256": "0631b01c9a4212d77f3267bd25508d7eefef15cadd76d54e783db5d21db46b0e",
+      "bytes": 497
     },
     {
       "path": "members/applications/36170f9e-8db9-4c52-90de-68575461298b.md",

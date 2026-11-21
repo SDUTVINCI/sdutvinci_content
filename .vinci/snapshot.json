@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-11-13T07:47:42.723Z",
+  "generatedAt": "2026-11-21T14:15:56.550Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -3969,12 +3969,12 @@
     {
       "memberId": "c7e229e4-01cb-40aa-9725-efbe51262d67",
       "memberKey": "liuyuchen",
-      "revisionId": "0e5e691f-722e-4777-a34e-b321f5df0396",
-      "revisionNumber": 1,
+      "revisionId": "9af99df9-29ea-4bde-b8c2-8e8b09dd6649",
+      "revisionNumber": 2,
       "sourcePath": "applications/3583a91e-566f-4725-95c7-c2aeeb6ebf63.md",
       "path": "members/applications/3583a91e-566f-4725-95c7-c2aeeb6ebf63.md",
-      "sha256": "12edc93f94c231985c747c7add96177f0ddf08c11dd63b8035b7c24026d61670",
-      "bytes": 524
+      "sha256": "0631b01c9a4212d77f3267bd25508d7eefef15cadd76d54e783db5d21db46b0e",
+      "bytes": 497
     },
     {
       "memberId": "06d2109e-2540-4495-a523-b68831e4272f",
