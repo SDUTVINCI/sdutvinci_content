@@ -2,10 +2,10 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-11-21T14:15:56.550Z",
+  "generatedAt": "2026-11-23T04:58:02.743Z",
   "snapshot": {
     "path": ".vinci/snapshot.json",
-    "sha256": "e3fc3fbec0f5abeb1636bddfbb0ac3297d2e72fde6df2459743662bf61914ece"
+    "sha256": "947f94c32b4e00d3ff7558d133116325ddc9361d72ba5201bba69dc3a1ed0b11"
   },
   "files": [
     {
@@ -319,6 +319,11 @@
       "bytes": 511
     },
     {
+      "path": "members/applications/44a8d7fa-8f77-49c5-8062-fa19c1ba177d.md",
+      "sha256": "c15a86e9b68affe4903619090429eef7232cc7271bef680af3d769201361c723",
+      "bytes": 523
+    },
+    {
       "path": "members/applications/46b22def-dcbe-486d-afff-7163c6394e10.md",
       "sha256": "28e30643e38cc526642899d4501f19ebd4bec590ab995d1f31f11094bf706514",
       "bytes": 537
@@ -472,6 +477,11 @@
       "path": "members/applications/f057b345-c16b-44aa-9d03-1cb2238a9ac4.md",
       "sha256": "d1a0189c8348f05b8b25f42c36889910be26b6ce9f76b33f1712b769b00040d7",
       "bytes": 431
+    },
+    {
+      "path": "members/applications/f17d50d1-befe-41b2-b6e1-b72990d3ca08.md",
+      "sha256": "efd2e0590986d11ad7b81d6208c535fe3f3692a90eb0c1a4d073a2f8428c127d",
+      "bytes": 525
     },
     {
       "path": "members/applications/fa2a0571-9e7a-4b9a-a775-6aa149cf389a.md",

@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-11-21T14:15:56.550Z",
+  "generatedAt": "2026-11-23T04:58:02.743Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -4027,6 +4027,16 @@
       "bytes": 511
     },
     {
+      "memberId": "1280facc-9fc7-4990-ad24-0bbba8fba819",
+      "memberKey": "maruofei",
+      "revisionId": "4e340764-d8f9-45f0-956d-1a827f6aede3",
+      "revisionNumber": 1,
+      "sourcePath": "applications/44a8d7fa-8f77-49c5-8062-fa19c1ba177d.md",
+      "path": "members/applications/44a8d7fa-8f77-49c5-8062-fa19c1ba177d.md",
+      "sha256": "c15a86e9b68affe4903619090429eef7232cc7271bef680af3d769201361c723",
+      "bytes": 523
+    },
+    {
       "memberId": "b2b20b43-d05f-4d72-b5ae-30fa6b211e80",
       "memberKey": "zhangxinze",
       "revisionId": "c46dea4c-371b-4d3f-8d11-248e16997c4c",
@@ -4335,6 +4345,16 @@
       "path": "members/applications/f057b345-c16b-44aa-9d03-1cb2238a9ac4.md",
       "sha256": "d1a0189c8348f05b8b25f42c36889910be26b6ce9f76b33f1712b769b00040d7",
       "bytes": 431
+    },
+    {
+      "memberId": "262c8385-29f2-43d3-a6b6-10ad7a80b2b5",
+      "memberKey": "gechang",
+      "revisionId": "1df3e4ce-0dd3-46ed-9646-013e99e71342",
+      "revisionNumber": 1,
+      "sourcePath": "applications/f17d50d1-befe-41b2-b6e1-b72990d3ca08.md",
+      "path": "members/applications/f17d50d1-befe-41b2-b6e1-b72990d3ca08.md",
+      "sha256": "efd2e0590986d11ad7b81d6208c535fe3f3692a90eb0c1a4d073a2f8428c127d",
+      "bytes": 525
     },
     {
       "memberId": "775163ab-0902-4217-9666-56d5d32df63e",
