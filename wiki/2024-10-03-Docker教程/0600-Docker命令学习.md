@@ -177,7 +177,13 @@ docker login ccr.ccs.tencentyun.com
 docker login hkccr.ccs.tencentyun.com
 ```
 
-按提示输入 TCR 的登录用户名和密码。终端显示 `Login Succeeded` 时，表示登录成功。
+![](https://cdn.tungchiahui.cn/tungwebsite/assets/images/2024/10/03/1795594000136-f7b775d9.webp)
+
+登陆成功。
+
+![](https://cdn.tungchiahui.cn/tungwebsite/assets/images/2024/10/03/1795594010602-96e437c3.webp)
+
+![](https://cdn.tungchiahui.cn/tungwebsite/assets/images/2024/10/03/1795595924634-88346e05.webp)
 
 ###### 推送方式一（全新推送）
 
@@ -384,7 +390,7 @@ skopeo login --get-login ccr.ccs.tencentyun.com
 skopeo login --get-login hkccr.ccs.tencentyun.com
 ```
 
-如果已登录，命令会输出当前登录的 TCR 用户名。
+![](https://cdn.tungchiahui.cn/tungwebsite/assets/images/2024/10/03/1795594915089-4646e8ac.webp)
 
 比如我的为`tungchiahui/ros:humble-curc`，那么用户名命名空间为`tungchiahui`，镜像名为`ros`，tag为`humble-curc`。
 
