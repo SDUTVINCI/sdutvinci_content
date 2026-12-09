@@ -2,10 +2,10 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-09T05:55:12.025Z",
+  "generatedAt": "2026-12-09T06:14:51.544Z",
   "snapshot": {
     "path": ".vinci/snapshot.json",
-    "sha256": "884ff7042ee41e7ba64577d082fc450299002774e64aebf0c76d76989b29aeeb"
+    "sha256": "f4be1939248686eb62ea7a2f481cffa77f5bd1b1b29309b09cf7af44de196e0b"
   },
   "files": [
     {
@@ -635,8 +635,8 @@
     },
     {
       "path": "wiki/2023-10-05-Cplusplus教学/1000-结构体与共用体.md",
-      "sha256": "36d6b251136989971089616f6135ccd2723a8672f2e973ae92ee2e12e285276e",
-      "bytes": 15852
+      "sha256": "86b5dc5c229869206cdd90016bcbdc0abe0b0bee918b1d6739dd6ac98d00ac40",
+      "bytes": 18755
     },
     {
       "path": "wiki/2023-10-05-Cplusplus教学/1100-内存分区与生命周期.md",

@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-09T05:55:12.025Z",
+  "generatedAt": "2026-12-09T06:14:51.544Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -276,13 +276,13 @@
     },
     {
       "articleId": "1ab42134-2ecc-55e7-83ef-d66620be941e",
-      "revisionId": "443887fb-8769-410e-abe2-4e2b29e1f9fa",
-      "revisionNumber": 3,
+      "revisionId": "8f707784-bba9-46d1-be44-75fc404d40dc",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1000-结构体与共用体.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1000-结构体与共用体.md",
-      "sha256": "36d6b251136989971089616f6135ccd2723a8672f2e973ae92ee2e12e285276e",
-      "bytes": 15852
+      "sha256": "86b5dc5c229869206cdd90016bcbdc0abe0b0bee918b1d6739dd6ac98d00ac40",
+      "bytes": 18755
     },
     {
       "articleId": "8111dc18-d6df-5f5c-93cc-58a0cc1f7083",
