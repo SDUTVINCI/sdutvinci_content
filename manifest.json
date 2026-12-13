@@ -2,10 +2,10 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-13T06:17:39.261Z",
+  "generatedAt": "2026-12-13T14:54:07.054Z",
   "snapshot": {
     "path": ".vinci/snapshot.json",
-    "sha256": "862206d6d43bfee8e6b6d5bea3719fcc39e153776c16b98a56f768774f449f29"
+    "sha256": "4cc46a87656e3bfa7e10ae3e24291ccdb275aecdbdb9de8b4286348a9f980344"
   },
   "files": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "path": "members/2023/董佳辉.md",
-      "sha256": "aed4b7a3f794fccbaae5661aa05fbb91f415a984001d19df030bffc919fff144",
+      "sha256": "187f0ec33f7013f24e725590b49bbd8d617a3e677c90507e55df0734cdafb2b2",
       "bytes": 10962
     },
     {
