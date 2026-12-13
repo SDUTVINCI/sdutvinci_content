@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-13T06:12:41.572Z",
+  "generatedAt": "2026-12-13T06:16:11.420Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -4107,16 +4107,6 @@
       "bytes": 454
     },
     {
-      "memberId": "a0573ea5-1c2d-4d8c-9258-68ecf49ebd75",
-      "memberKey": "dengyuexiang",
-      "revisionId": "83153d9e-ca5f-47b4-a30a-7bbf3611faee",
-      "revisionNumber": 1,
-      "sourcePath": "applications/7190a7e7-8b74-4abd-bd94-b6d8abadf655.md",
-      "path": "members/applications/7190a7e7-8b74-4abd-bd94-b6d8abadf655.md",
-      "sha256": "daf57940f5960e9db778b94207e2f8eaf5e36b96b80083375ca24e99445aa53e",
-      "bytes": 645
-    },
-    {
       "memberId": "1ae06c91-5c01-477e-953f-c26326a384ea",
       "memberKey": "chenrongrong",
       "revisionId": "c26a34fa-fe17-4f64-94fc-15874668f4b3",
@@ -4175,16 +4165,6 @@
       "path": "members/applications/9fb4f44f-afb4-4eb1-a4f2-862c374f0793.md",
       "sha256": "64661a41aa29778477ca481967200c0c7ded44fe293e4fccbe24091ce881ec2d",
       "bytes": 446
-    },
-    {
-      "memberId": "ea0370c8-af9e-4e11-9d3e-275fea4cde89",
-      "memberKey": "kongweiyi1",
-      "revisionId": "8029e209-1648-478f-8a21-346ea98c70e3",
-      "revisionNumber": 2,
-      "sourcePath": "applications/a60a1038-553e-47e9-a5c0-690104a67301.md",
-      "path": "members/applications/a60a1038-553e-47e9-a5c0-690104a67301.md",
-      "sha256": "afafdca6423febcd05fe79015ac57c081d8b6bc7b5283050d721c3b2c923b233",
-      "bytes": 511
     },
     {
       "memberId": "bb8b0a3a-2d9e-4b74-a46b-0d3a28aa0571",
