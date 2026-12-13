@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-13T06:16:11.420Z",
+  "generatedAt": "2026-12-13T06:17:39.261Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -3897,16 +3897,6 @@
       "bytes": 459
     },
     {
-      "memberId": "65d9c106-81a9-456d-a896-ce95d2a8eb8b",
-      "memberKey": "zhaonike",
-      "revisionId": "b6736bc2-18ca-45ba-bf1a-173c25bafca6",
-      "revisionNumber": 1,
-      "sourcePath": "applications/164bcf30-79be-408f-a811-9f0d519c0921.md",
-      "path": "members/applications/164bcf30-79be-408f-a811-9f0d519c0921.md",
-      "sha256": "7b128c27983a788cd840847fac856ae7b67b4e5b16ce999f2d8b949499818ee3",
-      "bytes": 512
-    },
-    {
       "memberId": "c3ee23af-7a8c-4a37-9d97-f8d025cbffcf",
       "memberKey": "leiqianhe",
       "revisionId": "5996cef5-32fc-49ee-8f59-6326bd59f4d9",
@@ -3987,16 +3977,6 @@
       "bytes": 534
     },
     {
-      "memberId": "9e329b9a-a099-4b68-a5a1-9872118f6242",
-      "memberKey": "liuyijiao",
-      "revisionId": "52266528-1d3b-4a76-ad5b-eeb6fb3a1139",
-      "revisionNumber": 1,
-      "sourcePath": "applications/394ceb33-67e3-46f4-aae8-6a87ff462e35.md",
-      "path": "members/applications/394ceb33-67e3-46f4-aae8-6a87ff462e35.md",
-      "sha256": "5d34142632915c979814935f526da4361458e30b58f1f50e3f42b578c5fa2faf",
-      "bytes": 462
-    },
-    {
       "memberId": "247517f2-b94f-45f3-bcd0-ea3936e1a60e",
       "memberKey": "lujiamin",
       "revisionId": "52475e5b-1d63-4892-88b5-471acbb0be15",
@@ -4035,16 +4015,6 @@
       "path": "members/applications/44a8d7fa-8f77-49c5-8062-fa19c1ba177d.md",
       "sha256": "c15a86e9b68affe4903619090429eef7232cc7271bef680af3d769201361c723",
       "bytes": 523
-    },
-    {
-      "memberId": "b2b20b43-d05f-4d72-b5ae-30fa6b211e80",
-      "memberKey": "zhangxinze",
-      "revisionId": "c46dea4c-371b-4d3f-8d11-248e16997c4c",
-      "revisionNumber": 1,
-      "sourcePath": "applications/46b22def-dcbe-486d-afff-7163c6394e10.md",
-      "path": "members/applications/46b22def-dcbe-486d-afff-7163c6394e10.md",
-      "sha256": "28e30643e38cc526642899d4501f19ebd4bec590ab995d1f31f11094bf706514",
-      "bytes": 537
     },
     {
       "memberId": "ca2c93eb-3ee7-44c3-9cc4-1ac534b04a42",
@@ -4245,16 +4215,6 @@
       "path": "members/applications/df18713c-65a3-4f03-b975-cdf151fcd0fa.md",
       "sha256": "4c64c0132eb1bacf45ddb27825ef238cdd23e5c7b5083efcd3072ff386257511",
       "bytes": 467
-    },
-    {
-      "memberId": "1fa58261-250b-4b12-8100-13aa008bcff8",
-      "memberKey": "wangfeilin",
-      "revisionId": "c8024cc8-cd5e-4119-8e54-dce43edd3074",
-      "revisionNumber": 1,
-      "sourcePath": "applications/e032a291-95af-4bdf-a09a-82b2bd09add1.md",
-      "path": "members/applications/e032a291-95af-4bdf-a09a-82b2bd09add1.md",
-      "sha256": "7916c52bed47c4b3696e1b6c29fb3caa3645b55e32f8effaba25090f1bf58afc",
-      "bytes": 514
     },
     {
       "memberId": "c66f6d77-d95e-4d21-bfda-56832ae9373e",
