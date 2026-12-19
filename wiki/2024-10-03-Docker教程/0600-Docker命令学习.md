@@ -7,7 +7,7 @@ description: |-
 authors:
   - dongjiahui
 publishedAt: 2024-10-03T00:00:00.000Z
-updatedAt: 2026-12-09T05:55:12.019Z
+updatedAt: 2026-12-19T06:10:04.329Z
 ---
 
 ### 参考文档
@@ -18,7 +18,7 @@ https://www.runoob.com/docker/docker-tutorial.html
 
 | 命令 | 描述 | 示例 |
 |:---|:---|:---|
-| docker run | 创建并启动一个新的容器。 | docker run -it ubuntu bash |
+| docker run | 创建并启动一个新的容器。 | 见下方的容器启动模板。 |
 | docker build | 通过指定的 Dockerfile 创建一个新的镜像。 | docker build -t myimage . |
 | docker pull | 从 Docker 仓库拉取镜像。 | docker pull ubuntu |
 | docker push | 将本地镜像推送到 Docker 仓库。 | docker push myimage |
@@ -52,64 +52,61 @@ https://www.runoob.com/docker/docker-tutorial.html
 #### **run命令的参数（非常重要）**
 | 参数/配置 | 功能说明 | 重要性与参考依据 |
 |:---|:---|:---|
-| --name=ros_jazzy_opencv411_cuda128_cudnn971_noble | 指定容器名称，便于后续管理 | 替代随机生成的容器名。 |
+| --name=ros_opencv_cuda | 指定容器名称，便于后续管理 | 替代随机生成的容器名。 |
 | --gpus all | 允许容器访问宿主机所有GPU资源，需NVIDIA驱动支持 | 用于CUDA加速等GPU依赖任务。 |
-| -e NVIDIA_DRIVER_CAPABILITIES=all | 启用NVIDIA驱动的全部功能（如CUDA、图形渲染） | 确保容器内GPU功能完整67。 |
+| -e NVIDIA_DRIVER_CAPABILITIES=all | 启用NVIDIA驱动的全部功能（如CUDA、图形渲染） | 用于运行需要 GPU 计算或图形显示的应用。 |
 | -dit | 组合参数：- -d：后台运行容器（Detached模式）- -i：保持标准输入（STDIN）开放- -t：分配伪终端（TTY） | 允许容器在后台运行并支持交互操作。 |
 | --privileged | 赋予容器完全主机权限（可访问设备、内核模块等） | 用于需要直接操作硬件的场景（如访问USB设备），但存在安全风险。 |
-| -v /dev:/dev \ | 映射宿主机的/dev目录 | 用于需要直接操作硬件的场景（如访问USB设备），这样可以热插拔，容器会直接看到宿主机生成的设备别名，但存在安全风险。 |
+| `-v /dev:/dev` | 映射宿主机的/dev目录 | 用于需要直接操作硬件的场景（如访问USB设备），这样可以热插拔，容器会直接看到宿主机生成的设备别名，但存在安全风险。 |
 | --net=host | 共享宿主机网络命名空间（容器使用宿主机IP和端口） | 简化网络配置，无NAT，这样的话，网络效率更高，局域网设备更容易发现。 |
-| --group-add audio--group-add video--group-add dialout | 将容器用户加入宿主机用户组：- audio：音频设备访问- video：视频设备访问- dialout：串口设备访问 | 避免权限问题（如避免无法调用摄像头、麦克风）。 |
-| -e DISPLAY=$DISPLAY-e XAUTHORITY=/home/tungchiahui/.Xauthority-e WAYLAND_DISPLAY-e XDG_RUNTIME_DIR-e QT_QPA_PLATFORM=xcb | 配置图形显示环境：- 绑定宿主机显示接口（X11或Wayland）- 设置GUI应用渲染后端 | 支持容器内运行图形界面应用（如OpenCV可视化）。 |
-| -v /tmp/.X11-unix:/tmp/.X11-unix:rw-v /dev/dri:/dev/dri | 挂载宿主机图形设备：- X11套接字目录- 直接渲染管理器（DRI）设备 | 实现容器内图形显示。 |
-| -v $HOME/.Xauthority:/home/tungchiahui/.Xauthority:ro | 挂载X11认证文件（只读） | 确保容器有权连接宿主机显示服务。 |
-| -v /run/user/1000/wayland-0-v /run/user/1000 | 挂载Wayland显示协议相关目录 | 支持Wayland协议的图形显示。 |
-| --ulimit nofile=1024:524288 | 设置进程**最大可打开文件数（nofile）**的方式，用于控制容器或进程运行时的文件句柄数量限制。--ulimit <限制类型>=<软限制>:<硬限制> | 如果默认限制太小，可能会出现 "too many open files" 的错误。所以在容器运行或系统服务启动时，需要调大这个值。--ulimit nofile=4096:65536 |
-| -v /home/tungchiahui:/home/tungchiahui | 挂载宿主机用户目录到容器内同名路径 | 实现宿主机与容器间文件共享（如代码、数据持久化）。 |
-| -w /home/tungchiahui | 设置容器启动后的默认工作目录 | 直接进入项目路径，方便执行命令2324。 |
-| tungchiahui/ros-opencv:jazzy-411-cuda128-cudnn971-noble | 镜像名称指定镜像及标签，包含：- ROS 2 Jazzy- OpenCV 4.11- CUDA 12.8- cuDNN 9.7.1 | 提供预配置的深度学习与机器人开发环境。 |
+| --ipc=host | 与宿主机共享 IPC 命名空间。 | 便于同一台主机上的 ROS 2 节点通过共享内存通信。仅对可信镜像使用此参数。 |
+| `--group-add audio`、`--group-add video`、`--group-add dialout` | 添加音频、视频和串口设备对应的用户组。 | 便于访问麦克风、摄像头和串口。 |
+| `DISPLAY`、`XAUTHORITY`、`WAYLAND_DISPLAY`、`XDG_RUNTIME_DIR`、`QT_QPA_PLATFORM=xcb` | 通过 `-e` 配置图形环境。 | 让 Qt 程序通过 X11 或 XWayland 显示窗口。 |
+| `-v /tmp/.X11-unix:/tmp/.X11-unix:rw` | 挂载 X11 套接字目录。 | 让容器连接宿主机的显示服务。 |
+| `-v "$HOME/.Xauthority:$HOME/.Xauthority:ro"` | 只读挂载 X11 认证文件。 | 让容器读取当前用户的 X11 授权信息。 |
+| `/run/user/$(id -u)/wayland-0`、`/run/user/$(id -u)` | 挂载 Wayland 套接字和当前用户的运行时目录。 | 根据当前用户的 UID 确定路径。 |
+| `-v "$HOME:$HOME"` | 将当前用户的主目录挂载到容器内的相同路径。 | 容器可以读写宿主机主目录中的文件。 |
+| `-w "$HOME"` | 将工作目录设为当前用户的主目录。 | 启动后在该目录中执行命令。 |
+| tungchiahui/ros-opencv:humble-411-cuda128-cudnn970-jammy | 指定容器使用的镜像及标签。 | 此示例使用包含 ROS 2 Humble、OpenCV 4.11、CUDA 12.8 和 cuDNN 的镜像。 |
 
 
-**我已经写好了一个非常完备的运行命令了,你直接用我的就可以.**
-
-下方这条命令一定要在普通用户下运行，不要在root用户下运行，其实加不加`sudo`加不加`sudo -E`都无所谓。
-
-用户已经被加到docker组了，不用`sudo`也行跑，其次，`sudo`运行的话，你的`$HOME`变量也不会变，更何况加上-E的话，这样你的`$HOME`更不可能变了。
+请用普通用户登录宿主机的图形桌面，在终端中运行以下命令。Shell 会在调用 `sudo` 前展开当前用户的 `$HOME` 和 `$(id -u)`。模板使用特权模式，并允许容器读写主目录，请只运行可信镜像。
 
 ```bash
 sudo docker run --name=ros_opencv_cuda \
---gpus all \
--e NVIDIA_DRIVER_CAPABILITIES=all \
--e DISPLAY=$DISPLAY \
--dit \
---privileged \
---net=host \
---group-add audio \
---group-add video \
---group-add dialout \
--e XAUTHORITY=$HOME/.Xauthority \
--e WAYLAND_DISPLAY=$WAYLAND_DISPLAY \
--e XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR \
--e QT_QPA_PLATFORM=xcb \
--v /tmp/.X11-unix:/tmp/.X11-unix:rw \
--v /dev:/dev \
--v $HOME/.Xauthority:$HOME/.Xauthority:ro \
--v /run/user/$(id -u)/wayland-0:/run/user/$(id -u)/wayland-0 \
--v /run/user/$(id -u):/run/user/$(id -u) \
--v $HOME:$HOME \
--w $HOME \
-tungchiahui/ros-opencv:humble-411-cuda128-cudnn970-jammy
+    --gpus all \
+    -e NVIDIA_DRIVER_CAPABILITIES=all \
+    -e DISPLAY="$DISPLAY" \
+    -dit \
+    --privileged \
+    --net=host \
+    --ipc=host \
+    --group-add audio \
+    --group-add video \
+    --group-add dialout \
+    -e XAUTHORITY="$HOME/.Xauthority" \
+    -e WAYLAND_DISPLAY="$WAYLAND_DISPLAY" \
+    -e XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" \
+    -e QT_QPA_PLATFORM=xcb \
+    -v /tmp/.X11-unix:/tmp/.X11-unix:rw \
+    -v /dev:/dev \
+    -v "$HOME/.Xauthority:$HOME/.Xauthority:ro" \
+    -v "/run/user/$(id -u)/wayland-0:/run/user/$(id -u)/wayland-0" \
+    -v "/run/user/$(id -u):/run/user/$(id -u)" \
+    -v "$HOME:$HOME" \
+    -w "$HOME" \
+    tungchiahui/ros-opencv:humble-411-cuda128-cudnn970-jammy
 ```
 
 **你需要自己手动修改的内容：**
 
-1.  `NVIDIA_DRIVER_CAPABILITIES=all` `--gpus all`没有英伟达显卡请注释。
+1.  模板默认启用 NVIDIA GPU。没有 NVIDIA 显卡时，运行前请删除 `--gpus all` 和 `-e NVIDIA_DRIVER_CAPABILITIES=all` 两行。
 
 2.  \--name后面请自己为容器起名。
 
 3.  最后一行仓库名称请你自己找对应的镜像填上。
 
-4.  ROS1在Fedora发行版下会爆内存，需要添加上下面这个参数，如果你不是Fedora和ROS1,**请不要加**。(现在其实也很少用ROS1了,ROS1已经逐步淘汰了)
+4.  在 Fedora 上运行 ROS 1 时，如果需要限制容器内进程可同时打开的文件数，可以添加以下参数。这里的软限制是 1024，硬限制是 524288。其他环境按需设置。
 
 ```bash
 --ulimit nofile=1024:524288 \

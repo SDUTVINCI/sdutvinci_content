@@ -2,10 +2,10 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-13T14:54:07.054Z",
+  "generatedAt": "2026-12-19T06:10:04.334Z",
   "snapshot": {
     "path": ".vinci/snapshot.json",
-    "sha256": "4cc46a87656e3bfa7e10ae3e24291ccdb275aecdbdb9de8b4286348a9f980344"
+    "sha256": "d5ed672e765540f0ef8ffe73643ee0b0b60403bb0164c08563a2569813ee1f2a"
   },
   "files": [
     {
@@ -1570,8 +1570,8 @@
     },
     {
       "path": "wiki/2024-03-30-Linux教程/0600-其他可选配置.md",
-      "sha256": "b5020a0545d90ccadbf45e18888e261e4cfc8a5fdfa0d79c4ddfdd56d593d59a",
-      "bytes": 26951
+      "sha256": "453e89e3d54108be7ad366045c4e2b1d224a2d322619b9632a9b85a33d2088af",
+      "bytes": 27615
     },
     {
       "path": "wiki/2024-03-30-Linux教程/0700-QEMU-KVM虚拟机.md",
@@ -1845,18 +1845,18 @@
     },
     {
       "path": "wiki/2024-10-03-Docker教程/0500-docker容器里的程序的图形界面弹不出来.md",
-      "sha256": "aaca5875e3a83c7bea74188a174e99e6432445276c76f39636aa359f8a0bb976",
-      "bytes": 1199
+      "sha256": "b3cda322dbefe750e5d2b6627124bee8daf266cd40051ff9465588968f73f2ab",
+      "bytes": 1798
     },
     {
       "path": "wiki/2024-10-03-Docker教程/0600-Docker命令学习.md",
-      "sha256": "e32f8e899b8e634ac28b1e40c4b50e806d8639010d9d6f9538f7cd9289d29d19",
-      "bytes": 16894
+      "sha256": "30b63f428e6b3a25664d75ff8eca6f0382242fa579123b9446989cb9938f3330",
+      "bytes": 16380
     },
     {
       "path": "wiki/2024-10-03-Docker教程/0650-手动创建Docker镜像.md",
-      "sha256": "c11bca8fed51a55dc5134c545de00d6b89dbb33289ef772990496f0836e9677b",
-      "bytes": 13133
+      "sha256": "1c5d5db0bafb3484b17eaa3555d0df3bc75c382fd89343c02d6f6b6b92cfb65c",
+      "bytes": 13244
     },
     {
       "path": "wiki/2024-10-03-Docker教程/0675-VScode远程开发.md",

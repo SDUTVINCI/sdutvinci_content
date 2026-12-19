@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-13T14:54:07.054Z",
+  "generatedAt": "2026-12-19T06:10:04.334Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -2216,13 +2216,13 @@
     },
     {
       "articleId": "4ed3b8d8-d58f-58d7-9912-61da678abb98",
-      "revisionId": "dbc647f6-d38e-4485-aab0-b36c24cad3b3",
-      "revisionNumber": 3,
+      "revisionId": "70845d3e-c981-4311-a198-cd87e41070b2",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2024-03-30-Linux教程/0600-其他可选配置.md",
       "path": "wiki/2024-03-30-Linux教程/0600-其他可选配置.md",
-      "sha256": "b5020a0545d90ccadbf45e18888e261e4cfc8a5fdfa0d79c4ddfdd56d593d59a",
-      "bytes": 26951
+      "sha256": "453e89e3d54108be7ad366045c4e2b1d224a2d322619b9632a9b85a33d2088af",
+      "bytes": 27615
     },
     {
       "articleId": "de38ca60-99a5-5cd7-9d8b-3d4b4472d323",
@@ -2766,33 +2766,33 @@
     },
     {
       "articleId": "6605e10a-d824-52a2-be6a-a848864e992b",
-      "revisionId": "d35559b0-bb8b-4aeb-8e9a-42b5f477293f",
-      "revisionNumber": 2,
+      "revisionId": "f15cfd5d-9a40-426c-bee5-524ed2c853f7",
+      "revisionNumber": 3,
       "collection": "wiki",
       "relativePath": "2024-10-03-Docker教程/0500-docker容器里的程序的图形界面弹不出来.md",
       "path": "wiki/2024-10-03-Docker教程/0500-docker容器里的程序的图形界面弹不出来.md",
-      "sha256": "aaca5875e3a83c7bea74188a174e99e6432445276c76f39636aa359f8a0bb976",
-      "bytes": 1199
+      "sha256": "b3cda322dbefe750e5d2b6627124bee8daf266cd40051ff9465588968f73f2ab",
+      "bytes": 1798
     },
     {
       "articleId": "dbf32c73-f58c-5982-b48d-6113912e1a42",
-      "revisionId": "e3da1be0-a308-4767-a358-e28950b070c2",
-      "revisionNumber": 5,
+      "revisionId": "58b0da30-d3df-4947-9f95-4a404f833cd2",
+      "revisionNumber": 6,
       "collection": "wiki",
       "relativePath": "2024-10-03-Docker教程/0600-Docker命令学习.md",
       "path": "wiki/2024-10-03-Docker教程/0600-Docker命令学习.md",
-      "sha256": "e32f8e899b8e634ac28b1e40c4b50e806d8639010d9d6f9538f7cd9289d29d19",
-      "bytes": 16894
+      "sha256": "30b63f428e6b3a25664d75ff8eca6f0382242fa579123b9446989cb9938f3330",
+      "bytes": 16380
     },
     {
       "articleId": "8b5f3aed-3bf2-5d43-91d3-b0b1a46ee231",
-      "revisionId": "72301eea-2971-4bc7-ac05-ebd8333e54ca",
-      "revisionNumber": 4,
+      "revisionId": "c94e3bca-2381-4505-a138-a3d632ea8898",
+      "revisionNumber": 5,
       "collection": "wiki",
       "relativePath": "2024-10-03-Docker教程/0650-手动创建Docker镜像.md",
       "path": "wiki/2024-10-03-Docker教程/0650-手动创建Docker镜像.md",
-      "sha256": "c11bca8fed51a55dc5134c545de00d6b89dbb33289ef772990496f0836e9677b",
-      "bytes": 13133
+      "sha256": "1c5d5db0bafb3484b17eaa3555d0df3bc75c382fd89343c02d6f6b6b92cfb65c",
+      "bytes": 13244
     },
     {
       "articleId": "433b8088-08dd-57d6-9490-71caf2077c1f",

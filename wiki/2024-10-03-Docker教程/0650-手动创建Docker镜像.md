@@ -5,7 +5,7 @@ description: （嫌麻烦的话，直接去看各种docker容器部署的章节�
 authors:
   - dongjiahui
 publishedAt: 2024-10-03T00:00:00.000Z
-updatedAt: 2026-10-06T09:22:17.214Z
+updatedAt: 2026-12-19T06:10:04.331Z
 ---
 
 Docker 镜像是通过 `Dockerfile` 文件来构建的。该文件没有任何扩展名，文件名固定为 `Dockerfile`。
@@ -137,27 +137,28 @@ docker build -t ubuntu24_cuda126_cudnn:latest .
 对应本教程的命令应该为:
 ```bash
 sudo docker run --name=ubuntu24cuda126 \
---gpus all \
--e NVIDIA_DRIVER_CAPABILITIES=all \
--e DISPLAY=$DISPLAY \
--dit \
---privileged \
---net=host \
---group-add audio \
---group-add video \
---group-add dialout \
--e XAUTHORITY=$HOME/.Xauthority \
--e WAYLAND_DISPLAY=$WAYLAND_DISPLAY \
--e XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR \
--e QT_QPA_PLATFORM=xcb \
--v /tmp/.X11-unix:/tmp/.X11-unix:rw \
--v /dev/dri:/dev/dri \
--v $HOME/.Xauthority:$HOME/.Xauthority:ro \
--v /run/user/$(id -u)/wayland-0:/run/user/$(id -u)/wayland-0 \
--v /run/user/$(id -u):/run/user/$(id -u) \
--v $HOME:$HOME \
--w $HOME \
-ubuntu24_cuda126_cudnn:latest
+    --gpus all \
+    -e NVIDIA_DRIVER_CAPABILITIES=all \
+    -e DISPLAY="$DISPLAY" \
+    -dit \
+    --privileged \
+    --net=host \
+    --ipc=host \
+    --group-add audio \
+    --group-add video \
+    --group-add dialout \
+    -e XAUTHORITY="$HOME/.Xauthority" \
+    -e WAYLAND_DISPLAY="$WAYLAND_DISPLAY" \
+    -e XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" \
+    -e QT_QPA_PLATFORM=xcb \
+    -v /tmp/.X11-unix:/tmp/.X11-unix:rw \
+    -v /dev:/dev \
+    -v "$HOME/.Xauthority:$HOME/.Xauthority:ro" \
+    -v "/run/user/$(id -u)/wayland-0:/run/user/$(id -u)/wayland-0" \
+    -v "/run/user/$(id -u):/run/user/$(id -u)" \
+    -v "$HOME:$HOME" \
+    -w "$HOME" \
+    ubuntu24_cuda126_cudnn:latest
 ```
 
 出现下列这一行,代表成功了.
