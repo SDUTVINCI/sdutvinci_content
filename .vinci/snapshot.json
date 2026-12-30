@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "layoutVersion": 1,
   "serializerVersion": 1,
-  "generatedAt": "2026-12-19T06:10:04.334Z",
+  "generatedAt": "2026-12-30T07:39:49.220Z",
   "files": [
     {
       "articleId": "6444deba-2907-501a-bb15-3f864401cf97",
@@ -166,23 +166,23 @@
     },
     {
       "articleId": "325b72d2-d1cd-44bd-881e-8c207106b38a",
-      "revisionId": "66e5b0df-6e8e-4793-9440-1db9b5083d34",
-      "revisionNumber": 1,
+      "revisionId": "9b4878b8-b4da-47df-8903-3adf87690543",
+      "revisionNumber": 2,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0100-0100-Linux开发环境搭建与测试.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0100-0100-Linux开发环境搭建与测试.md",
-      "sha256": "70fb14a9f8a914244cf1d74d05f8a2fb5ee590b4bf0b1f323f8e1fcef3abe14c",
-      "bytes": 13156
+      "sha256": "eb1ed5935f5f31561bbed331beeb08b0ec1cf8aa9fab13bacc84bb6cc980b5fa",
+      "bytes": 13084
     },
     {
       "articleId": "0ac49b15-6667-4a33-b105-4ce0191bd966",
-      "revisionId": "fb434e59-7da4-444d-abdd-4ee5b4297966",
-      "revisionNumber": 2,
+      "revisionId": "ef067c86-546b-44eb-b802-db39d2fee1d7",
+      "revisionNumber": 3,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0100-0200-Windows开发环境搭建与测试.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0100-0200-Windows开发环境搭建与测试.md",
-      "sha256": "8e8efd712b62baf6e14fc2d2e985e8c332eab373473de7b3ffa82f4191e8c1ee",
-      "bytes": 25314
+      "sha256": "e85079cd957fa924ee50bd9bcf112132239d576c371c84aa53588d01fd5fa4be",
+      "bytes": 24622
     },
     {
       "articleId": "d9ef7ec2-e090-5ce7-8d13-88782d596fbe",
@@ -206,33 +206,33 @@
     },
     {
       "articleId": "1b35141d-6683-5472-b462-693f02a36cc3",
-      "revisionId": "27119c2e-f0b4-4030-901f-665debf56020",
-      "revisionNumber": 4,
+      "revisionId": "ee59815c-9dec-450e-b5c8-a409d014bfc3",
+      "revisionNumber": 5,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0300-数据类型与数据存放.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0300-数据类型与数据存放.md",
-      "sha256": "86be41ed5e8d52623417ebf81152213d004c6b940b147ce3737f0f844a90681d",
-      "bytes": 19977
+      "sha256": "36b6039613638434a90ffce681dd7fbb5169a72f756acaacef47ade2fd894c76",
+      "bytes": 16039
     },
     {
       "articleId": "974e5789-20eb-5b1d-9791-9270a78dabe8",
-      "revisionId": "1b42f47e-45ed-43c7-a48e-3dc22cb1dd21",
-      "revisionNumber": 3,
+      "revisionId": "d6c627ad-8a0a-4914-8d77-8f8a1c403937",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0400-输入输出.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0400-输入输出.md",
-      "sha256": "2f37569c6d1061af5e359a50ef0032f61873a40f1c09f4be88393fb8237e45cf",
-      "bytes": 4281
+      "sha256": "107b1da7e04ef5326cec73d6044c4c8a8400c016951508542ea25466ab3cff12",
+      "bytes": 4286
     },
     {
       "articleId": "68cdd9c1-e66b-59d0-90fa-749a2cc497ea",
-      "revisionId": "15c1e8dc-96f9-4e3b-a464-14eb4c1f4acd",
-      "revisionNumber": 3,
+      "revisionId": "e0da3edc-f61e-46b7-98bd-858f01deb991",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0500-运算符.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0500-运算符.md",
-      "sha256": "86bae45a3ae2aedd35805b00454620bf24d98fca4ad94370680bf0fd408ac4d4",
-      "bytes": 6945
+      "sha256": "8eec2b70b296ffb74bae3b393341f419e52f8c5f87a997528678bfd75b7e0dd7",
+      "bytes": 15635
     },
     {
       "articleId": "0fd9d2d4-b98d-5b80-8a69-0dd5d9e41dea",
@@ -246,33 +246,33 @@
     },
     {
       "articleId": "c27b821f-06c0-5a9b-ac20-305a0ad5f3b7",
-      "revisionId": "15e257cd-934f-4701-b086-65db863c0e78",
-      "revisionNumber": 3,
+      "revisionId": "4eabae70-d95f-4fc2-8fa9-7969f297fad5",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0700-数组.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0700-数组.md",
-      "sha256": "3a1a2fe14b129b17cc5da38fa950179635d38a7ef35b26e04572be004c1169f1",
-      "bytes": 9053
+      "sha256": "b4afd988af8667d1b8c2e13f09a9177f283b7091ba79133d6fe38bd4ddc3794c",
+      "bytes": 9730
     },
     {
       "articleId": "628ed36c-a523-5c52-a6aa-e9639593df8e",
-      "revisionId": "60552d93-982a-4f0e-9fac-2b94be967532",
-      "revisionNumber": 6,
+      "revisionId": "79c2f333-ff36-4245-bdbd-c5b6b71f2803",
+      "revisionNumber": 7,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0800-函数与头文件.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0800-函数与头文件.md",
-      "sha256": "5ee75e332a5ef3bf2f64095dc5f73296a77078d281fb9b15445f7c3065e4ac7e",
-      "bytes": 32202
+      "sha256": "c8d404522ef8149c0eed388c271e2ab219a5e2e98eb54d534ed19a719aa0dc9c",
+      "bytes": 33835
     },
     {
       "articleId": "0a7f19a4-b995-5d17-bcdf-27a6c8cc54ab",
-      "revisionId": "8cded513-8875-4017-bdc8-8b924d83ced0",
-      "revisionNumber": 3,
+      "revisionId": "87da4975-62a0-4a76-bc86-142e645bab9e",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/0900-指针.md",
       "path": "wiki/2023-10-05-Cplusplus教学/0900-指针.md",
-      "sha256": "77f53da93521d0cd7a85adb242f1ad297c3f8e585631fb8c2a7dd38d64a1e671",
-      "bytes": 6108
+      "sha256": "bc0fab81796eeee5a80e2e29f609079f09aa176a8352283b95810d835cdbd0bd",
+      "bytes": 22823
     },
     {
       "articleId": "1ab42134-2ecc-55e7-83ef-d66620be941e",
@@ -286,23 +286,23 @@
     },
     {
       "articleId": "8111dc18-d6df-5f5c-93cc-58a0cc1f7083",
-      "revisionId": "15c26da6-0b79-44cd-9742-119b800c882b",
-      "revisionNumber": 3,
+      "revisionId": "484717f6-8ea9-41b3-8d28-602e287b8d7c",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1100-内存分区与生命周期.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1100-内存分区与生命周期.md",
-      "sha256": "99589325a384ce106d43f9c120d0d412e329685328f035728c750d5d8474f33d",
-      "bytes": 8183
+      "sha256": "9d41eb3788b24c22da452bb4710c9272b679316f9a7a24bcf0bdbc98e7b6b379",
+      "bytes": 8793
     },
     {
       "articleId": "7a5ebe57-c4a3-5ab9-9e0e-7bcf20bf9748",
-      "revisionId": "ba2bd13e-df49-4aee-beed-371ab4e2ac4a",
-      "revisionNumber": 3,
+      "revisionId": "bb654e8d-9c99-432c-9894-5590768100c1",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1200-引用.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1200-引用.md",
-      "sha256": "d3676da6a09cc07dc9a87acb04a4647d289e24bd64913c5d67313eca91d45e72",
-      "bytes": 4425
+      "sha256": "d03e94555e49708f0c1f4c8fe084bfd99e495c6a4090b5b1787553bb5298d238",
+      "bytes": 5237
     },
     {
       "articleId": "9f870e5a-6ad9-5c63-a147-5104d32f7686",
@@ -315,14 +315,64 @@
       "bytes": 9788
     },
     {
-      "articleId": "ff90a54c-ca25-496d-b7ec-bd77d5228082",
-      "revisionId": "8f056505-0e67-4a30-9431-ecbd3cb784e6",
+      "articleId": "4239741e-7900-4e80-b9d9-796842d24565",
+      "revisionId": "8c05ae95-eaab-403c-a7f5-3eb7f90c3129",
       "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1320-0100-static关键字.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1320-0100-static关键字.md",
+      "sha256": "41967e08206833da734023ccf0eb24159349d5c5a9eccc464a6b438e27baad13",
+      "bytes": 10097
+    },
+    {
+      "articleId": "cd820761-8eb2-438b-b2dd-8223d3ea5d9e",
+      "revisionId": "52bec54d-70ea-4e3a-ac95-53cc0bf0d24b",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1320-0200-extern与链接属性.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1320-0200-extern与链接属性.md",
+      "sha256": "890a6c9060ecf78a169ecf4baa0c0852c575cd452f1682f90d79cd203d0c8ee5",
+      "bytes": 10272
+    },
+    {
+      "articleId": "a734bd3b-be23-4437-b357-92f539eddceb",
+      "revisionId": "133267bf-b9b7-4626-8bdb-2fccfcee8e30",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1320-0300-const与volatile.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1320-0300-const与volatile.md",
+      "sha256": "3f49079f383ce772b08e57b027ef73b4bbd26cbce4d632ad5eae11a20e959631",
+      "bytes": 10117
+    },
+    {
+      "articleId": "be1b59b9-ecb6-49f9-9905-4afc4c7dcc84",
+      "revisionId": "538534e8-54d7-42a8-b19c-65e5eda5deaf",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1320-0400-inline与单一定义规则.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1320-0400-inline与单一定义规则.md",
+      "sha256": "6fb4f15f108ebe9b55ba2f86e0df6b785817f37f3fda63ac7dcf8da353b0dd32",
+      "bytes": 19437
+    },
+    {
+      "articleId": "b5ea154f-0de5-4539-abcb-59c279404d3d",
+      "revisionId": "ef321b6a-679d-4a49-80a6-983b7083eab0",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1320-关键字.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1320-关键字.md",
+      "sha256": "59487017ac2fdece3602835a76b8de7ad27a36cfb3b0787ccaddf3ff13cb1714",
+      "bytes": 6391
+    },
+    {
+      "articleId": "ff90a54c-ca25-496d-b7ec-bd77d5228082",
+      "revisionId": "e399d2ef-aebf-4c20-a946-4fc329ac9f05",
+      "revisionNumber": 2,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1350-命名空间.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1350-命名空间.md",
-      "sha256": "5c9fbda59df8f3f8eaf85219d1f271090552763788cdb068a166228923cff93a",
-      "bytes": 3404
+      "sha256": "d1353d9da787a22cfef2e41306a3d8bc5b8b1668a25310c042d3e11682b676f6",
+      "bytes": 3667
     },
     {
       "articleId": "25f83876-766a-58ac-a006-6d865f048a24",
@@ -336,23 +386,23 @@
     },
     {
       "articleId": "7b4e97e5-f6ec-5c5b-9206-fa7f6228bccb",
-      "revisionId": "363e1d6a-1175-4f30-b4d4-e6433efafc72",
-      "revisionNumber": 3,
+      "revisionId": "77214df7-e9aa-470f-8d24-d60c2108639e",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1400-0200-对象初始化和清理.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1400-0200-对象初始化和清理.md",
-      "sha256": "44ee3883fcee1ea08bc11a809e38d496e3fb0ff0c11878f82df8ace5f81f945b",
-      "bytes": 13100
+      "sha256": "1b5439b74932c911edbce33efa7d37c57824579a68d26b6f872a9ea00285bc7d",
+      "bytes": 16100
     },
     {
       "articleId": "47424ba7-e426-541f-9618-1166ce0f501d",
-      "revisionId": "9e3d4f09-01a4-42b9-b362-a0f0988e003d",
-      "revisionNumber": 6,
+      "revisionId": "2ff075ef-172a-4045-bf5b-b223f95e898e",
+      "revisionNumber": 7,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1400-0300-对象模型与this指针.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1400-0300-对象模型与this指针.md",
-      "sha256": "7f5a03f238ab8dea3a7eb365be81e3f7a91b9299c7a185a7eeacac86642e1200",
-      "bytes": 4480
+      "sha256": "5783991846c1a32317959733bb0ccc503dfc4949b76da0d778bb1f49ac6d9923",
+      "bytes": 5875
     },
     {
       "articleId": "7be1ede2-b488-5b6e-af7d-85c0c7ce987c",
@@ -366,23 +416,23 @@
     },
     {
       "articleId": "4c97713a-f585-52bf-acc7-f1c448f1794c",
-      "revisionId": "f8fe47e4-fbdc-48ed-ac42-7f0e5ab5d5bf",
-      "revisionNumber": 3,
+      "revisionId": "601efd02-de61-4167-adbd-5b1a9dc53d72",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1400-0500-继承.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1400-0500-继承.md",
-      "sha256": "8e9d10e0f1485f9f8ddb1b378d231f9ce99d985b5568e924bbfd1a504a74cdff",
-      "bytes": 15007
+      "sha256": "3eb50b341fb64c49be442a09aa94b77d6e315cd5c9a5195f1bbbee80a0be01b7",
+      "bytes": 16574
     },
     {
       "articleId": "9d33b30b-08a8-5876-ae02-9962d1a5a158",
-      "revisionId": "ae45295b-3f4b-4ccc-bb4a-3e5c8f4f4804",
-      "revisionNumber": 3,
+      "revisionId": "3375f148-9f99-4fa1-abf4-2bf4d6a0b97c",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1400-0600-多态.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1400-0600-多态.md",
-      "sha256": "4dce6972fea9f93cccad91aab3be2279908881fea9ec908a630af34582f5541c",
-      "bytes": 12898
+      "sha256": "9a7fa2c2a346912f25e3e16699f0cd1a5f567ba0c9cbfd60b32f827193517990",
+      "bytes": 22118
     },
     {
       "articleId": "98519ce0-c69a-5856-9ae4-209b90d096d1",
@@ -416,23 +466,33 @@
     },
     {
       "articleId": "10600123-ce60-566e-94f0-fa9dff8f89ac",
-      "revisionId": "7ce972e7-5acd-4c76-bd42-c42b5d1b7986",
-      "revisionNumber": 3,
+      "revisionId": "e1d271e4-75cd-41e9-8028-93544cb457c1",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1600-异常处理与错误码.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1600-异常处理与错误码.md",
-      "sha256": "9656a5c18f45fc8387e62bef3aa29b6b7bc9e673d5116e134256a6a345d4a04c",
-      "bytes": 22050
+      "sha256": "6ca93b14a975f0e8632e21b0676a700023580c1778e58a90c3ef4c867f9c6019",
+      "bytes": 24836
     },
     {
       "articleId": "c40dfc84-2c5e-54da-9e43-15466a8ee780",
-      "revisionId": "36b0616b-714b-47a8-a81d-acc97e9135e1",
-      "revisionNumber": 3,
+      "revisionId": "fbc66d08-cdfe-4333-9d2d-f3d8adad93dc",
+      "revisionNumber": 4,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/1700-模板.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/1700-模板.md",
-      "sha256": "62c117f009abd048756d0ea530cfc43d019d5c39687e61318e9fc2a77eb64c16",
-      "bytes": 25904
+      "relativePath": "2023-10-05-Cplusplus教学/1700-0100-模板.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1700-0100-模板.md",
+      "sha256": "471f51738de9acb7281cd169ee262cbc8ed09617a36cfbe73569eecc537f527e",
+      "bytes": 29952
+    },
+    {
+      "articleId": "2a5a7db1-b09f-4dcd-a6a8-069c62ee4762",
+      "revisionId": "270a42fa-38fa-419c-aea4-e52baa176d60",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1700-模板与泛型编程基础.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1700-模板与泛型编程基础.md",
+      "sha256": "c8a2b8f2e0f8a18c190f5a9aee32a10f93ac4b74e2e907dd2d9f0d485d1ff4ae",
+      "bytes": 5918
     },
     {
       "articleId": "b6b9b429-3991-5d19-bcce-a6e9714ebc3b",
@@ -515,6 +575,16 @@
       "bytes": 12404
     },
     {
+      "articleId": "064654bf-bbb3-42cc-838c-6b9127ec26ce",
+      "revisionId": "62fa9d65-229b-412c-a831-a6b345099ad3",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1800-0850-std-pair-tuple.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1800-0850-std-pair-tuple.md",
+      "sha256": "fff92753f2a8e452386ffe06aa0e1b65a710446b43cab1f1d42a41fb4b61e658",
+      "bytes": 4684
+    },
+    {
       "articleId": "a89d7067-5b94-53cf-9fe4-9c45a9696ad9",
       "revisionId": "daa62f6a-234c-4b18-95a0-ba3134757075",
       "revisionNumber": 4,
@@ -525,6 +595,16 @@
       "bytes": 9184
     },
     {
+      "articleId": "d37bb438-102b-49b3-bae0-2d7674590bee",
+      "revisionId": "7c1a0d74-849f-4c71-a6fc-bc8a3d9e84dd",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1800-0950-unordered-set.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1800-0950-unordered-set.md",
+      "sha256": "4cc5ed49b542429495b72334910a6d892fcb52005fa5823d9ba3a9abb2437523",
+      "bytes": 3673
+    },
+    {
       "articleId": "da32c92e-f18c-43c5-8c59-fb61b109bda6",
       "revisionId": "33fc721d-32d7-47a2-9a23-f3f997b67e61",
       "revisionNumber": 1,
@@ -533,6 +613,16 @@
       "path": "wiki/2023-10-05-Cplusplus教学/1800-1000-map容器.md",
       "sha256": "3861cab516c9971e105aec058b651d6667342db0f830ac00d49873b822bfcb4f",
       "bytes": 7615
+    },
+    {
+      "articleId": "73f7f3bb-1acf-4ace-a11b-3771c56b6b74",
+      "revisionId": "bccddc0e-2c82-4c4e-89b1-4dea8b10ed28",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1800-1050-unordered-map.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1800-1050-unordered-map.md",
+      "sha256": "adf60e64d4d881405f6cf576d915a187731c43247b593b898a5c689cb4236cba",
+      "bytes": 3393
     },
     {
       "articleId": "f742c12e-9a9e-572b-9d12-e984bb143a82",
@@ -546,23 +636,33 @@
     },
     {
       "articleId": "a7b8c846-17fc-561f-9e5d-907d2d2462ae",
-      "revisionId": "27b2b05e-d9a2-4aa0-b590-642fcba87aed",
-      "revisionNumber": 5,
+      "revisionId": "1cf3a009-2386-4e87-806b-d2bb6630f459",
+      "revisionNumber": 6,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1800-1200-常用算法.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1800-1200-常用算法.md",
-      "sha256": "649c37b20180a9e83855769fc7da82b666267cbaec5307437239fe99d31b1dae",
-      "bytes": 31629
+      "sha256": "58d40ca4f494f62a9bc02f6ad018b9b59765cf67ad557680d25487ce319eb7eb",
+      "bytes": 32412
+    },
+    {
+      "articleId": "7e1b5620-b925-4237-8174-177dc77d2a48",
+      "revisionId": "a15fd91d-7890-4ac7-aad1-b9781bb1f4cf",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/1800-1300-随机数库.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/1800-1300-随机数库.md",
+      "sha256": "4c8266fb821dca68ddefdcadc336d6ce8927b704218fcc49b8d57ce574b468c7",
+      "bytes": 4827
     },
     {
       "articleId": "8a799769-1884-57b9-8ad8-1bfaa941aa9f",
-      "revisionId": "2dcb7fe4-5150-4b16-9b3b-48055487163f",
-      "revisionNumber": 2,
+      "revisionId": "61d851c4-521c-4fae-af1f-24c82a3b1d17",
+      "revisionNumber": 3,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/1800-STL提高编程.md",
       "path": "wiki/2023-10-05-Cplusplus教学/1800-STL提高编程.md",
-      "sha256": "c40f9d61e36571413af8dc4b8b829ac9c970d8771b29151682d359d83be550b9",
-      "bytes": 1006
+      "sha256": "ab38b83eff700b6da7cfc75156407bed6e43b1f14203e298567a470250b3abfe",
+      "bytes": 1254
     },
     {
       "articleId": "ad859441-24d2-5e66-9359-d4cf33eaa3d5",
@@ -576,183 +676,533 @@
     },
     {
       "articleId": "59b9b4fd-67de-583a-abe8-f42e44350f6d",
-      "revisionId": "38b0742c-b405-43d0-aace-04d851680529",
-      "revisionNumber": 4,
+      "revisionId": "b3801938-f0b6-474f-810b-35dd3ee496f2",
+      "revisionNumber": 5,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-auto.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-auto.md",
-      "sha256": "e12811bdcf9d639ded72a0cbdd93e3585e3b547d5f15f5783e498827ed8aa441",
-      "bytes": 13696
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-0100-auto.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-0100-auto.md",
+      "sha256": "5ea8dd2ac932ccba9a9528135756f2cc77b7dc5564f40f19955eec2703f3843e",
+      "bytes": 15016
+    },
+    {
+      "articleId": "ea8420c3-46bc-446a-aca5-ee244f71bd7b",
+      "revisionId": "13ccbe9c-3349-4868-8055-51d79f0b439c",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-0200-decltype.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-0200-decltype.md",
+      "sha256": "7b5600c80968253c6c48e6b789dbbeecfd5c8cba9194f1e6c63336be0aef1ca6",
+      "bytes": 17052
+    },
+    {
+      "articleId": "0f845b09-e8a1-4bd2-b6f7-2bae034d321f",
+      "revisionId": "dc990658-7650-4d2e-8109-0634197c9f5f",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-0300-尾置返回类型.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-0300-尾置返回类型.md",
+      "sha256": "9b5be1ce778fa0ae7d4356e6dc85002ea3a3a982e0e2b2d66f18a5ecdc2ea105",
+      "bytes": 15567
     },
     {
       "articleId": "41b5286f-d236-512e-b468-33f5bd3aaee1",
-      "revisionId": "b9dd97a5-279e-4eb4-8af6-c90bdc483059",
-      "revisionNumber": 3,
+      "revisionId": "6f7bc031-3e7a-40d1-8c0a-bb3abd0b7e02",
+      "revisionNumber": 4,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0200-nullptr.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0200-nullptr.md",
-      "sha256": "122cbbae36b7923e4c17b7ca341aa5246cca1a1c012be8c2cf604f19e0eaa08a",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-0400-nullptr.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-0400-nullptr.md",
+      "sha256": "82c95545a3075187182239c3322001190f11e3dad743a852b3f4d07c0aa47866",
       "bytes": 7897
     },
     {
       "articleId": "fc2ca1e3-53f0-5a10-8936-573ec8bda527",
-      "revisionId": "0b760929-8a4e-4b4c-a78c-81555f4545ab",
-      "revisionNumber": 2,
+      "revisionId": "9008ce83-a343-433c-a33a-fbb9de97505c",
+      "revisionNumber": 3,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0300-using.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0300-using.md",
-      "sha256": "8b21ddf314b9b10897874cf4b228deeba7d84a2c49fc8e5d6f7fe3f880e083dc",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-0500-using.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-0500-using.md",
+      "sha256": "7757a3d0bc46f7c6428f3fbbfdd230e286a69615ed401d1bcddf01d8705be6aa",
       "bytes": 8369
     },
     {
       "articleId": "577a8386-9b39-567b-aee7-1137563c4131",
-      "revisionId": "afd0c55a-47ff-4808-883a-aed2dbd2deaa",
-      "revisionNumber": 2,
+      "revisionId": "6898047b-7b06-4f2e-a852-cb77a46ea3dd",
+      "revisionNumber": 3,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0400-enum-class.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0400-enum-class.md",
-      "sha256": "17680046e1075712a203f8cea0c9b3a3d923357e526010f2c1cb821aff391960",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-0600-enum-class.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-0600-enum-class.md",
+      "sha256": "27959b12df1bfc80d5b27e6a98a843a179cde6dd5bbd49f40cf00a5dff8c8e4e",
       "bytes": 7995
     },
     {
-      "articleId": "6fc6d39b-bd15-523a-b50c-a9bf54eadcfa",
-      "revisionId": "92332fb3-405a-46a2-94d3-5f7422902c4a",
-      "revisionNumber": 3,
+      "articleId": "c3005de0-51fd-4fdf-aad1-c894bf1b06a7",
+      "revisionId": "721c6a16-2bb4-4bb8-9088-b7784e31bcdd",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0500-范围for循环.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0500-范围for循环.md",
-      "sha256": "e8c689bcd03ae2cbedc124490510caa7d63165fb9cc217be8906bee27138bd91",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0100-类型推导与基础语法.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0100-类型推导与基础语法.md",
+      "sha256": "3619c8e0ddaebd702cba729476c536cee3a74d342c2630adb9ec0b5759dcf6f0",
+      "bytes": 1884
+    },
+    {
+      "articleId": "6fc6d39b-bd15-523a-b50c-a9bf54eadcfa",
+      "revisionId": "d0c4f087-07bd-4c40-9b45-b567151e18e3",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0200-0100-范围for循环.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0200-0100-范围for循环.md",
+      "sha256": "72bb207a5ad663f3c5eb491e20d7871db42b3c4e0d284dc5b847feec90ef18af",
       "bytes": 9606
     },
     {
       "articleId": "39308aed-c061-587d-8a39-28eb86e126c8",
-      "revisionId": "4f3ff4b7-d9ce-478d-8e81-8e86cfa69f78",
-      "revisionNumber": 3,
+      "revisionId": "e304b722-ca91-48a6-98bf-be7e4a4531ff",
+      "revisionNumber": 4,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0600-结构化绑定.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0600-结构化绑定.md",
-      "sha256": "401bb82d64b526a4faad2d63f8242f760a8298d24240a57f282b23fccb0bef90",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0200-0200-结构化绑定.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0200-0200-结构化绑定.md",
+      "sha256": "9d9bf8ff72b512dd9f17eeae78fe6a4fb290ee84002e8967e3f52de5bf5f9bc7",
       "bytes": 15092
     },
     {
-      "articleId": "11990f77-743a-5b3d-bbfc-39b5ff357c11",
-      "revisionId": "50aafd55-78b7-4c43-a950-c65456bd5715",
-      "revisionNumber": 2,
+      "articleId": "df56f202-87a2-4043-9f1b-91676aaf6ee1",
+      "revisionId": "67528812-ddc2-4768-be85-5456bb7b6979",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0700-constexpr.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0700-constexpr.md",
-      "sha256": "e2a77e1ff4f4076b2811f670f45869af8c7938b900bfbca74722c41fc24acfc5",
-      "bytes": 9989
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0200-0300-属性说明符.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0200-0300-属性说明符.md",
+      "sha256": "e16edcc2e8a7131e17118e67bf7bcd3e84105467abda00f8913522c92a1fd365",
+      "bytes": 3390
+    },
+    {
+      "articleId": "ece327a6-1f19-415c-a433-544aacc77218",
+      "revisionId": "9312a6e5-73b0-4613-8dec-abbc47ecace3",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0200-现代语法与代码表达.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0200-现代语法与代码表达.md",
+      "sha256": "1c3e4777e1ae1f78878ef8438823a47d599bd580b3c9657a398557c826106cf1",
+      "bytes": 1484
+    },
+    {
+      "articleId": "11990f77-743a-5b3d-bbfc-39b5ff357c11",
+      "revisionId": "cba6cf51-9533-4be9-a55e-fcf9555b0ec5",
+      "revisionNumber": 3,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0300-0100-constexpr.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0300-0100-constexpr.md",
+      "sha256": "56ebb4b9833a8c9e91e8e28a70a0fa5fb3e1b864743d309f8a692af79f9a950f",
+      "bytes": 15565
+    },
+    {
+      "articleId": "9d3bebca-80a5-4f6b-b05e-c58b73fbddaa",
+      "revisionId": "a6cc6035-e1f6-4120-8974-147dc07d8fad",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0300-0200-type-traits.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0300-0200-type-traits.md",
+      "sha256": "e39f35419ab4bcb66aab495b68903e5da6db1b124c3a7ca9d1f45e906b86dbe2",
+      "bytes": 6811
+    },
+    {
+      "articleId": "9e0a9481-64f9-4f2e-9f06-68f97ea498db",
+      "revisionId": "c9d72c73-c0b4-44f1-b7ba-39368a9ef2be",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0300-0300-if-constexpr.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0300-0300-if-constexpr.md",
+      "sha256": "549c70a4cf34429b7a91c4819026c1e04e54aa34d16dc5b9267e59c5cfd05b94",
+      "bytes": 4496
+    },
+    {
+      "articleId": "d9b16ce2-8f52-44e7-944f-d68ad661b155",
+      "revisionId": "1cbe6a7a-91f4-4e82-aa10-7b3e3fe8ea72",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0300-编译期编程.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0300-编译期编程.md",
+      "sha256": "952ecf6ea09f45fb016223c1ab8c7522fdaf7058f30b5340544aef8b2a37e5e7",
+      "bytes": 1379
     },
     {
       "articleId": "1811effd-36ce-51f1-8977-22ce4cb5d798",
-      "revisionId": "4127e719-3f85-4832-883d-a42bf4534dea",
-      "revisionNumber": 2,
+      "revisionId": "bdf43ed0-dbfa-447c-a1d4-95b0614675a3",
+      "revisionNumber": 3,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0800-RAII.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0800-RAII.md",
-      "sha256": "cac2a040130a10985a64974d991ebc20d2658822429807b75f6b5bce5417af59",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0400-0100-RAII.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0400-0100-RAII.md",
+      "sha256": "7ae9be4d54595549bd977ee97528e86c6297e201f9001f079e6ce36655ea0824",
       "bytes": 9464
     },
     {
-      "articleId": "984abb55-9efa-5a0b-871b-261fa67be406",
-      "revisionId": "a33c9e52-51d6-4f19-965d-cc418adb2b1d",
-      "revisionNumber": 3,
+      "articleId": "df755dd7-eea4-4452-8eed-7e796987841b",
+      "revisionId": "05094c66-858a-43d4-a28d-c74d6dbdfe93",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-智能指针.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-智能指针.md",
-      "sha256": "d37d395900a485e2af13eeb35eb49319aa9791ef426db6bb2c1e88ee8a41b993",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0400-0200-对象构造与特殊成员函数.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0400-0200-对象构造与特殊成员函数.md",
+      "sha256": "2ba04b74d9fc49fd8dbcb81668a8f52d22afa8d5c51fe1a150c91eeca9e1645d",
+      "bytes": 5804
+    },
+    {
+      "articleId": "984abb55-9efa-5a0b-871b-261fa67be406",
+      "revisionId": "a5c6417d-cb9a-4eb6-86c7-d6f8172a768a",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0400-0300-智能指针.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0400-0300-智能指针.md",
+      "sha256": "9e86a26b238d2b4b6689b1a414fffcb810f5a7ea256b898f19d4f64154bef0c0",
       "bytes": 16296
     },
     {
-      "articleId": "9f99e9d3-b483-509d-908b-267ac4d38f7a",
-      "revisionId": "313ee528-cba9-48fa-974c-958d976588d9",
-      "revisionNumber": 3,
+      "articleId": "bb1d0ff9-e768-41a2-87e3-30aee098d883",
+      "revisionId": "da326c4c-86a9-4936-90a1-1f0c5c52e2df",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1000-右值引用和移动语义.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1000-右值引用和移动语义.md",
-      "sha256": "0da59b8ba751cdc4d4adc8869866865d2161223171a49e50b62954c77af5fa06",
-      "bytes": 18127
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0400-对象生命周期与资源管理.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0400-对象生命周期与资源管理.md",
+      "sha256": "1f411cde3a179f8e982823fd70cee7b5c5c5e432f3c46f06e68a4927fe4d6923",
+      "bytes": 1553
+    },
+    {
+      "articleId": "9f99e9d3-b483-509d-908b-267ac4d38f7a",
+      "revisionId": "3a606bcb-d941-46ce-abf7-978e04da57cf",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0500-0100-右值引用和移动语义.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0500-0100-右值引用和移动语义.md",
+      "sha256": "c4a2f38e47d5167977c349e5e7892502c6d6047b00e2d14ba5fcb6fdd2cff529",
+      "bytes": 20228
+    },
+    {
+      "articleId": "55d60987-0cdd-4af7-a4e6-19bf88fb5abe",
+      "revisionId": "51440612-2445-461b-9567-423c8cbe42d2",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0500-0200-值类别与引用折叠.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0500-0200-值类别与引用折叠.md",
+      "sha256": "f001be2645da64778f8f5c0a1d9ac33caffe8cbb41de1a9822b42f2585676c7e",
+      "bytes": 4473
+    },
+    {
+      "articleId": "ec459a08-bceb-4598-baa4-bdb1caf9844d",
+      "revisionId": "ae34bf53-0bf0-4206-84e5-0c2f0b11633f",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0500-0300-完美转发.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0500-0300-完美转发.md",
+      "sha256": "3fce3b4bb4c42d3db22bacd3c04ac42f3d90c9beedfc43e75faef5e3365189fa",
+      "bytes": 6996
+    },
+    {
+      "articleId": "ec8170a7-916f-4258-9c4f-6d54c60570e3",
+      "revisionId": "b448234a-d9ee-415c-869c-8aadf681de86",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0500-移动语义与完美转发.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0500-移动语义与完美转发.md",
+      "sha256": "21db2713efa2068f8c833d416f8856896aa71d69741091fb2f3b72d04852f3da",
+      "bytes": 1641
+    },
+    {
+      "articleId": "085683c3-1fe5-484c-811a-bc4f818bbc67",
+      "revisionId": "e94b9df8-0ca6-4af3-a529-cb1899645882",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0600-0100-可变参数模板与折叠表达式.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0600-0100-可变参数模板与折叠表达式.md",
+      "sha256": "192f33c7bf85c1e3697d4e5d3c2ad248d6d39531b9933bc54f2272597ef42df0",
+      "bytes": 4624
+    },
+    {
+      "articleId": "2d71bfb1-f490-42b6-aae9-28befe5c43f9",
+      "revisionId": "68e966d4-1f32-4479-b7d3-34353f174469",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0600-0200-SFINAE.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0600-0200-SFINAE.md",
+      "sha256": "f2991ee4849dbdc4b6dc52fd4c9c2b2b367434b585425722781e7797fa056ddb",
+      "bytes": 6053
+    },
+    {
+      "articleId": "31cc7c33-6172-4df6-91bf-c2d200a82646",
+      "revisionId": "17d6b0d0-6700-4bee-b2ff-1e66ca97f13d",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0600-0300-Concepts与requires.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0600-0300-Concepts与requires.md",
+      "sha256": "a1f7dd07946091a60413c97fb475c7de746265ce1ccbb6c4b9a5ce58f39e020a",
+      "bytes": 5190
+    },
+    {
+      "articleId": "5ca07bdb-99fe-430d-84f7-12bd778f7f20",
+      "revisionId": "3c3e6e74-945a-4331-a1fb-a3da5d557d4b",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0600-0400-类模板参数推导.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0600-0400-类模板参数推导.md",
+      "sha256": "d75e5fa2763b4b25a837870628f046255f0ac5f2d9c798f62643c0ec86584c0d",
+      "bytes": 5675
+    },
+    {
+      "articleId": "8d68fe00-17b6-461d-af4d-614fe13fe42b",
+      "revisionId": "dbed6b11-67da-4126-9952-ed7f172bc9c0",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0600-现代泛型编程.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0600-现代泛型编程.md",
+      "sha256": "f980359f2c6c74b0562c0cb385d646a4d7eccba769c2cfc68e9474bc748807b8",
+      "bytes": 1700
     },
     {
       "articleId": "6b3d3baf-6516-530b-ba3e-31f3f31db56c",
-      "revisionId": "01853ef9-9bc7-4777-81bc-cdbd5860123c",
-      "revisionNumber": 4,
+      "revisionId": "b2aced8f-c33d-49bd-a336-8c792ec65d62",
+      "revisionNumber": 5,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1100-Lambda表达式.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1100-Lambda表达式.md",
-      "sha256": "bb192a1ac61ad6089167d2dd27e1addcc328d0ff7aadf98d287c3965e9a8a6ef",
-      "bytes": 26155
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0700-0100-Lambda表达式.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0700-0100-Lambda表达式.md",
+      "sha256": "65556b841dfe719121b2254fbc44a33498303e056feb37800513eb5fd103c4e6",
+      "bytes": 28494
     },
     {
       "articleId": "15ebf10a-6177-5b34-9a8f-61b1b11b2668",
-      "revisionId": "0f9acc14-b750-4ae1-83da-44eb9c908388",
-      "revisionNumber": 2,
+      "revisionId": "f5b5ee94-7961-4590-a943-edea5cd644cc",
+      "revisionNumber": 3,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1200-std-function.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1200-std-function.md",
-      "sha256": "8c744a3da929a7677a04a0b6b15f326c32fd6c900b3def453468e47395f9c61f",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0700-0200-std-function.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0700-0200-std-function.md",
+      "sha256": "267284b8addf070ad7f8f023fd1064b910d69577713d69608a9f6def0c831231",
       "bytes": 9321
     },
     {
       "articleId": "bcabba43-dc9a-5451-be98-95d47ae79c3d",
-      "revisionId": "d7112a72-2c3a-4b4d-a647-ffac97a19753",
-      "revisionNumber": 3,
+      "revisionId": "d535ec6e-9502-4aa9-8ebc-fbb597cbab6d",
+      "revisionNumber": 4,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1300-std-bind.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1300-std-bind.md",
-      "sha256": "3d32645fa93620d88b9fcee676d4e75343e69d0cf9c16e16b4d52ae4a48d4959",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0700-0300-std-bind.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0700-0300-std-bind.md",
+      "sha256": "2dc455667819cc74a383a7db165968feffdc131d7f23e4ae3d62d319083c60ab",
       "bytes": 11543
     },
     {
-      "articleId": "ebf6a6e6-8fa1-5e82-98d6-ca612743dedf",
-      "revisionId": "d8da7862-3280-42e7-adb2-5a744b5d0d0a",
-      "revisionNumber": 3,
+      "articleId": "792bc67b-fdd2-45d6-9e6b-bb4c1a86d428",
+      "revisionId": "2d8ccea1-d988-4b21-8895-eb680eadf095",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1400-std-optional.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1400-std-optional.md",
-      "sha256": "2f594d2b7b00ac067885f3231e1335358bf56cfb17897d097b3694502cc20253",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0700-0400-std-invoke-apply.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0700-0400-std-invoke-apply.md",
+      "sha256": "38804057ca6c964e4af61e2ab5e7850dfb7e70e57c799d7fdf835c18f9fa8301",
+      "bytes": 4703
+    },
+    {
+      "articleId": "3fd3a1ed-8b9c-4de4-be94-c77141c8e7a6",
+      "revisionId": "24844f37-0d38-423e-9602-0f064bcdbfb5",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0700-Lambda与可调用对象.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0700-Lambda与可调用对象.md",
+      "sha256": "a24a13ac907b151dccfacb6f7755aea46a4f3083a15edb1aa9dc06a2fc0f3505",
+      "bytes": 1662
+    },
+    {
+      "articleId": "ebf6a6e6-8fa1-5e82-98d6-ca612743dedf",
+      "revisionId": "bba80d68-ac40-4dd1-8c42-acbaef550d2b",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0800-0100-std-optional.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0800-0100-std-optional.md",
+      "sha256": "dbad8a4c168692d1ee19986def643aa8b7b6c7740bc2a2c6df406be4f98ec883",
       "bytes": 10294
     },
     {
-      "articleId": "253e20b2-f635-5ae3-8aa1-7302f7003577",
-      "revisionId": "f045bc9f-5235-4aa9-b95d-02b795b89f23",
-      "revisionNumber": 3,
+      "articleId": "29444ae9-9356-4455-aa60-76b008e50700",
+      "revisionId": "d5ca9583-e0db-4a4d-a82b-6ffd4551e278",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1500-std-variant.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1500-std-variant.md",
-      "sha256": "1a35ec50cce8b02433d651f3bca19a36dec90526bdcacc407f19c80e1589b8f2",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0800-0200-std-error-code.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0800-0200-std-error-code.md",
+      "sha256": "4e5bb452c297ccc2283388ec1c6153b656a065d211a4b7c34f216340cf707b60",
+      "bytes": 3701
+    },
+    {
+      "articleId": "7d099b5e-d3b0-4544-8e38-9adc2ed73387",
+      "revisionId": "7edc0cc3-9408-4cbb-a076-14a97cb5a0a8",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0800-0300-std-expected.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0800-0300-std-expected.md",
+      "sha256": "f95caafe68a52ff5d03ee7ff03448f7dcd85015452166855e045af8d3d2771a1",
+      "bytes": 4037
+    },
+    {
+      "articleId": "253e20b2-f635-5ae3-8aa1-7302f7003577",
+      "revisionId": "985f40a2-2f6a-4a1f-8283-4973161f26a4",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0800-0400-std-variant.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0800-0400-std-variant.md",
+      "sha256": "cbe48daf6863c9188f0a78c0e47047d8ed5502a1104e80777ff9aaa349674018",
       "bytes": 17974
     },
     {
-      "articleId": "65d43592-267e-5d8c-b75d-b3b8309b769a",
-      "revisionId": "c57ece1a-dd86-4da7-8afc-863d7230a275",
-      "revisionNumber": 3,
+      "articleId": "0464815a-407f-4f90-9c54-c3a41ed31f1b",
+      "revisionId": "95451a0f-210e-488d-ba78-26f09d564c2c",
+      "revisionNumber": 1,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1600-std-span.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1600-std-span.md",
-      "sha256": "e428c190fc341e96017ec5bc9db1021dd00bd3f4cdc58f12291a0fcd3cfc595b",
-      "bytes": 8410
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0800-数据表达与错误处理.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0800-数据表达与错误处理.md",
+      "sha256": "f36e892d2aa0c37ad75dfda35d1e41f4bf4161f90598052876b0d5b22fc80cb8",
+      "bytes": 1670
+    },
+    {
+      "articleId": "18fb968d-06ca-49c6-8347-bde1a565abdf",
+      "revisionId": "546862dd-9c7d-4356-8d66-b6af8e8cfd06",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-0100-std-string-view.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-0100-std-string-view.md",
+      "sha256": "ed50a9b189fc8e98795636d074fcfd1c63384ec9f514d5e084303a7aa06cb020",
+      "bytes": 3395
+    },
+    {
+      "articleId": "65d43592-267e-5d8c-b75d-b3b8309b769a",
+      "revisionId": "5886d379-109a-459f-af20-c72a9de84fda",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-0200-std-span.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-0200-std-span.md",
+      "sha256": "dcc48af97102884859b03bc5e580213e052273cc29be199f0708d9a9184ce7e0",
+      "bytes": 10960
+    },
+    {
+      "articleId": "dfcb1235-53d4-44d9-9c49-b6c099281eff",
+      "revisionId": "139c09ce-e0d9-43f2-893b-a6477eead1c2",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-0300-二进制数据处理.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-0300-二进制数据处理.md",
+      "sha256": "cfeeb9ea808f843db61a17e7992427888d00b01f47feb56ddfdb588215012bbe",
+      "bytes": 6993
+    },
+    {
+      "articleId": "7fc2664d-484a-4abe-9b75-a2555cf845da",
+      "revisionId": "d63a6854-58d0-4d0e-a05b-cda63b111b66",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-0400-内存对齐与对象生命周期.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-0400-内存对齐与对象生命周期.md",
+      "sha256": "2e56cd0eda06bd17b4376c44910505019a64af7b22897be307970dce2c82811e",
+      "bytes": 6341
+    },
+    {
+      "articleId": "222336d8-171e-4bdc-b9f5-2663c5d88d4c",
+      "revisionId": "6992d478-f9fa-40ac-b85f-cd6bb8a86f7f",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-0500-固定容量存储与类型擦除.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-0500-固定容量存储与类型擦除.md",
+      "sha256": "14d1c446a76054b5e0284ff738284568d70249c1b41e445246e21562a0b870fe",
+      "bytes": 17099
+    },
+    {
+      "articleId": "f834148f-6bd3-462c-bf79-66c0a5fd5b0d",
+      "revisionId": "f8c5ee1b-151b-4489-9d20-d68cf0f6565a",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-0900-内存与二进制数据处理.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-0900-内存与二进制数据处理.md",
+      "sha256": "04216efe4e2eaebe5e4d38f2e9645d2bf52cd349783f13bf4292fcb61ff27050",
+      "bytes": 2054
+    },
+    {
+      "articleId": "e6d02f45-df98-428c-b7e5-9a5619e39ef6",
+      "revisionId": "564655f4-b268-48d6-8d2a-7b80332ce3f1",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1000-0100-Ranges与Views.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1000-0100-Ranges与Views.md",
+      "sha256": "59244cc672109ad5df52cb82530bd585cfe87dac3282eab7a2e32687532653d7",
+      "bytes": 4334
+    },
+    {
+      "articleId": "5f016648-e89a-45bf-a134-9adb0245f151",
+      "revisionId": "0c888802-0b14-408a-b32b-4cb129a63c0e",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1000-0200-数值工具与安全转换.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1000-0200-数值工具与安全转换.md",
+      "sha256": "cd252634166eb5aa7e845e04cd39503f522f2f0bb92c3bb4780f9f3c35b4e6bf",
+      "bytes": 5617
+    },
+    {
+      "articleId": "327e32ef-e632-4d6e-ac24-01bae4548b32",
+      "revisionId": "60be15e2-6aa9-440a-8530-2827cbe58d14",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1000-现代算法与数值工具.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1000-现代算法与数值工具.md",
+      "sha256": "748a9a0d99530921f7051d7f747770d2b47805efd798c1d484eaa84a1378dab8",
+      "bytes": 1431
     },
     {
       "articleId": "7960b879-27ad-580b-b4cd-088400451a74",
-      "revisionId": "c5cbfeb0-0200-4fda-81a0-aaeaf2e0dff6",
-      "revisionNumber": 3,
+      "revisionId": "ed639ba3-70aa-4b9a-a63a-8a0320f47f54",
+      "revisionNumber": 4,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1700-std-format-print.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1700-std-format-print.md",
-      "sha256": "48d031b4bc4a1230fea88e37cb4bf3d256541f6a94df8a10e5eebf5bb923f2a9",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1100-0100-std-format-print.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1100-0100-std-format-print.md",
+      "sha256": "52ef76ab3e537d3277b69437abf55c5896fb8c10e5ef7274977470e66ee4dc11",
       "bytes": 8595
     },
     {
       "articleId": "cc29835e-d658-55d3-ada9-ed4e7e680fa1",
-      "revisionId": "b77754ed-db01-4374-9aed-122dd961d15b",
+      "revisionId": "45e54983-526e-4184-b46e-c365f53ebfa4",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1100-0200-std-chrono.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1100-0200-std-chrono.md",
+      "sha256": "f19b8726ed99a8f4a54f9600411e383fee5ec4c636e3f8628bba82d96a03a4e7",
+      "bytes": 15755
+    },
+    {
+      "articleId": "d49c8e13-6eb5-52f3-b0f5-3b1131a2d0c1",
+      "revisionId": "cc07008f-9767-4a38-aec9-6279ca0eb100",
+      "revisionNumber": 4,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1100-0300-std-filesystem.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1100-0300-std-filesystem.md",
+      "sha256": "a1d0000e5f3d9250c377030acc6b78629ddcff56ce340a1425b2de1fd05f8885",
+      "bytes": 11618
+    },
+    {
+      "articleId": "cb95e85c-754b-4daa-aa93-0d4e1766b807",
+      "revisionId": "3298b3c6-efbe-4bc0-8143-8f9702dfebd8",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1100-现代标准库工具.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1100-现代标准库工具.md",
+      "sha256": "b0a3fed5c8cd233c6342fa707b3bf6ba5599c043aa17b4a6355fdc28505b313a",
+      "bytes": 1440
+    },
+    {
+      "articleId": "f2961246-33e5-5a2e-9683-ce26c9d2ade0",
+      "revisionId": "544e8a1e-f874-49d5-9bdb-68a03ab81538",
       "revisionNumber": 3,
       "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-1800-std-chrono.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-1800-std-chrono.md",
-      "sha256": "9e0d386864bc10fcbdec3b9ecb5f0dd62f1e83bdb205ac364c038c5b2093498c",
-      "bytes": 12516
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1200-0100-modules简介.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1200-0100-modules简介.md",
+      "sha256": "967fd16b5dd70c8f71707828106dd416d42e0983e29c7ef9c7e037ba1a191e78",
+      "bytes": 8595
+    },
+    {
+      "articleId": "a9a602d3-3086-46c3-8d0e-291a608dba98",
+      "revisionId": "558c2e91-3f83-4474-b563-f2b15f757afd",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1200-模块化编程.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1200-模块化编程.md",
+      "sha256": "551b4b336f2b3822e661c0b2099f1b7ff88dd0d5d89969f0f75e93d7034638e9",
+      "bytes": 1310
     },
     {
       "articleId": "aad9d3a1-6d6b-4cea-901e-35fddbba7245",
@@ -803,6 +1253,16 @@
       "path": "wiki/2023-10-05-Cplusplus教学/2000-1900-1100-std-thread.md",
       "sha256": "4e1c698140abf28e2d0830258ab9eb901b4076e6316d6fcd5bf6629e52ea26d0",
       "bytes": 17260
+    },
+    {
+      "articleId": "c0245272-a406-4bd9-a71e-3664a538c57b",
+      "revisionId": "8b826a10-7470-43b8-9126-cb568b2e5ace",
+      "revisionNumber": 1,
+      "collection": "wiki",
+      "relativePath": "2023-10-05-Cplusplus教学/2000-1900-1150-thread-local.md",
+      "path": "wiki/2023-10-05-Cplusplus教学/2000-1900-1150-thread-local.md",
+      "sha256": "db9ea104918473349eaa890ecb8a5ee0eef2fc1410a4969bc2b8bed640c3da1b",
+      "bytes": 7724
     },
     {
       "articleId": "57a7534d-ee34-447a-bd84-5990f4fae553",
@@ -866,43 +1326,23 @@
     },
     {
       "articleId": "1e43ef63-6b90-48a4-9257-e1504f4510cb",
-      "revisionId": "9784b1ef-ade7-40b8-8d7a-443782cb9370",
-      "revisionNumber": 1,
+      "revisionId": "9e377851-5eef-4c71-9e9e-d0f93f6405c5",
+      "revisionNumber": 2,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/2000-1900-并发并行与协程.md",
       "path": "wiki/2023-10-05-Cplusplus教学/2000-1900-并发并行与协程.md",
-      "sha256": "4203a5da1daac51a93cce75d0a45995f58b9e9f482fe56fdc67ebd411059cb44",
-      "bytes": 2540
-    },
-    {
-      "articleId": "d49c8e13-6eb5-52f3-b0f5-3b1131a2d0c1",
-      "revisionId": "aaf6cce5-4fd0-4b70-b8da-983d688f5324",
-      "revisionNumber": 3,
-      "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-2000-std-filesystem.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-2000-std-filesystem.md",
-      "sha256": "8bfa8de70623d102c3a9a386e8fc5c2698433e9216425fe37d57abff4b4b0161",
-      "bytes": 11618
-    },
-    {
-      "articleId": "f2961246-33e5-5a2e-9683-ce26c9d2ade0",
-      "revisionId": "0779c189-df28-4ddd-9f65-7da9251ff327",
-      "revisionNumber": 2,
-      "collection": "wiki",
-      "relativePath": "2023-10-05-Cplusplus教学/2000-2100-modules简介.md",
-      "path": "wiki/2023-10-05-Cplusplus教学/2000-2100-modules简介.md",
-      "sha256": "056aa1180347a39cd9cbccf2e892cda2591c4107d01c4dd79d02229bd7c48113",
-      "bytes": 8595
+      "sha256": "36a7c0c774932cf1d04f8da88e2b1b000e9be7797151ba4331e889152dea2780",
+      "bytes": 2866
     },
     {
       "articleId": "c4b69756-e9c9-5bd0-9975-42058e00a8c1",
-      "revisionId": "add1fcc8-3518-40cc-bd99-f59f4eb96674",
-      "revisionNumber": 3,
+      "revisionId": "6b89fa1f-5635-4af5-80f4-2c95bd2a6824",
+      "revisionNumber": 4,
       "collection": "wiki",
       "relativePath": "2023-10-05-Cplusplus教学/2000-现代C++.md",
       "path": "wiki/2023-10-05-Cplusplus教学/2000-现代C++.md",
-      "sha256": "3a1470c96aa503a10e893d7e5d8e87cb699ddb658427e6c2f2811d2c39160255",
-      "bytes": 8718
+      "sha256": "804049e65c9f0118932fd85204546c9a14dfef9a98adba0298d6b561b14db294",
+      "bytes": 12789
     },
     {
       "articleId": "e71788de-afde-5566-9b26-a6e0f604c94a",
